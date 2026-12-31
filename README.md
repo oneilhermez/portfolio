@@ -6,4 +6,4 @@ Updated with:
 - Arial font
 - Projects section after Selected work
 - Solar tracking/light meter project image
-- Hajomi Studios games section (Yokaiverse Idle, Yokai: Pack Opening)
+- Yokaiverse Studios games section (Yokaiverse Idle, Yokai: Pack Opening)
