@@ -297,3 +297,122 @@ footer p {
   .image-toggle { min-height: 0; }
   .toggle-panel img { min-height: 240px; height: auto; }
 }
+
+
+/* ===== Section links ===== */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.jump a {
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.7);
+  border-radius: 999px;
+  padding: 7px 15px;
+  font-size: .95rem;
+}
+
+.jump a:hover {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: white;
+}
+
+/* ===== Games ===== */
+.games-section {
+  margin-top: 58px;
+}
+
+.games-section > h2 {
+  margin-bottom: 22px;
+}
+
+.studio {
+  padding: clamp(22px, 4vw, 38px);
+  margin: 0 0 34px;
+}
+
+.studio p {
+  max-width: 880px;
+  color: var(--muted);
+  font-size: 1.03rem;
+  margin: 0;
+}
+
+.game-title {
+  margin: 40px 0 18px;
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: .82rem;
+  letter-spacing: 0;
+  font-weight: normal;
+  background: var(--coral);
+  color: white;
+  border-radius: 999px;
+  padding: 4px 11px;
+}
+
+.project.wide {
+  display: block;
+}
+
+.project.wide > img,
+.project.wide > video {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  object-fit: contain;
+  background: #1b1340;
+}
+
+.project.wide > div:not(.image-flip) {
+  padding: clamp(20px, 3vw, 32px) clamp(22px, 4vw, 42px);
+}
+
+.image-flip.dark {
+  min-height: 0;
+  background: #1b1340;
+}
+
+.image-flip.dark .flip-panel img {
+  height: auto;
+  object-fit: contain;
+  background: #1b1340;
+}
+
+#reveal-image-1:checked ~ .panel-1,
+#reveal-image-2:checked ~ .panel-2,
+#pack-image-1:checked ~ .panel-1,
+#pack-image-2:checked ~ .panel-2 {
+  display: block;
+}
+
+#reveal-image-1:checked ~ .flip-controls label[for="reveal-image-1"],
+#reveal-image-2:checked ~ .flip-controls label[for="reveal-image-2"],
+#pack-image-1:checked ~ .flip-controls label[for="pack-image-1"],
+#pack-image-2:checked ~ .flip-controls label[for="pack-image-2"] {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: white;
+}
+
+.project.wide .image-flip,
+.project.wide .flip-panel {
+  padding: 0;
+}
+
+.project.wide .flip-controls {
+  padding: 0;
+}

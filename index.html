@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Oneil Hermez - Portfolio</title>
-  <meta name="description" content="Portfolio of Oneil Hermez: design, modeling, mechanical systems, 3D work, and interactive experiences.">
+  <meta name="description" content="Portfolio of Oneil Hermez: reactor visualization, mechanical systems, 3D work, and games from Hajomi Studios.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,22 +13,27 @@
       <div>
         <h1>Oneil Hermez - Portfolio</h1>
         <p class="lead">Engineering Physics at Smith Engineering - Mechanical Substream</p>
+        <nav class="jump" aria-label="Sections">
+          <a href="#work">Reactor work</a>
+          <a href="#projects">Projects</a>
+          <a href="#games">Games</a>
+        </nav>
       </div>
       <img class="portrait" src="oneil-portrait.jpg" alt="Portrait of Oneil Hermez">
     </header>
 
     <section class="about card">
       <h2>About me</h2>
-      <p>I am interested in mechanical systems, user experiences, and game mechanics. I am a Virtual Reality Design Specialist supervised by Francesco Ambrogi, Mechanical and Materials Engineering Professor at Queen’s, with FEBUS and the Engineering Teaching and Learning Team.</p>
-      <p>In my free time, I work as an independent game developer. I like creating 3D animations, low-poly 3D models, clean interfaces, and intuitive experiences. I use Blender and Unity to build, test, improve, and present my work.</p>
+      <p>I am interested in mechanical systems, nuclear and quantum technology, user experiences, and game mechanics. From May to September 2026, I was a Virtual Reality Specialist with FEBUS and the Engineering Teaching and Learning Team, supervised by Francesco Ambrogi, Mechanical and Materials Engineering Professor at Queen’s.</p>
+      <p>Right now I run my own game studio, Hajomi Studios, as a 12-month professional entrepreneurship internship with the Rose Innovation Hub at Queen’s, supervised by Gregory Bavington. I like creating 3D animations, low-poly 3D models, clean interfaces, and intuitive experiences, and I use Blender, Unity, and Lua to build, test, improve, and present my work.</p>
     </section>
 
     <section class="info card">
       <h2>Info About Selected Work</h2>
-      <p>This work was made starting from my time as a Virtual Reality Specialist with FEBUS &amp; ETLT, and will continue to be updated until the end of August. There are also projects below outlining other work I've done with different tools.</p>
+      <p>The reactor work below was made during my time as a Virtual Reality Specialist with FEBUS &amp; ETLT (May to September 2026). Further down are my other projects and the games I am building at Hajomi Studios.</p>
     </section>
 
-    <section class="work">
+    <section class="work" id="work">
       <h2>Selected work</h2>
 
       <article class="project">
@@ -126,7 +131,7 @@
 
 
 
-    <section class="projects-section">
+    <section class="projects-section" id="projects">
       <h2>Projects</h2>
 
       <article class="project image-flip-project">
@@ -155,10 +160,111 @@
         </div>
       </article>
 
-      <article class="project text-only">
+    </section>
+
+
+    <section class="games-section" id="games">
+      <h2>Hajomi Studios</h2>
+
+      <div class="studio card">
+        <p>Hajomi Studios is my own game studio, which I run as a professional entrepreneurship internship with the Rose Innovation Hub at Queen’s University (September 2026 to September 2027). I design and build every game myself, from the gameplay systems and interface to the animation and 3D assets.</p>
+      </div>
+
+      <h3 class="game-title">Yokaiverse Idle <span class="tag">In development</span></h3>
+
+      <article class="project wide">
+        <img src="yokaiverse-fight.jpg" alt="Yokaiverse Idle battle on a snowy route with a team of four pixel-art characters">
         <div>
-          <h3>Froodit</h3>
-          <p>More information soon!</p>
+          <h3>Idle battles</h3>
+          <p>An idle monster-collecting game in pixel art. A team of four fights on its own as it travels from route to route. Turns come from each character’s attack bar, and every knockout builds energy toward an ultimate.</p>
+        </div>
+      </article>
+
+      <article class="project wide">
+        <video controls preload="metadata" poster="yokaiverse-mega-poster.jpg">
+          <source src="yokaiverse-mega-ultimates.mp4" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+        <div>
+          <h3>MEGA ultimates</h3>
+          <p>Legendary characters fill a MEGA bar for a special ultimate with its own short scene and music. Shown here: Kikyo’s “10s Across the Board!”, Shidare’s “Let The Show Begin!” and Tasogare’s “Stars! Help Me!”.</p>
+        </div>
+      </article>
+
+      <article class="project wide">
+        <img src="yokaiverse-starlet-sisters-banner.jpg" alt="Starlet Sisters event wormhole banner featuring Saoto and Yoshino">
+        <div>
+          <h3>Starlet Sisters event banner</h3>
+          <p>Players summon new characters through event wormholes. The Starlet Sisters banner features two legendary sisters: Saoto, the Midnight Diva, and Yoshino, the Morning Star.</p>
+        </div>
+      </article>
+
+      <article class="project wide">
+        <video controls preload="metadata" poster="yokaiverse-wormhole-poster.jpg">
+          <source src="yokaiverse-wormhole-summon.mp4" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+        <div>
+          <h3>Wormhole summoning</h3>
+          <p>Every summon is a flight through a wormhole. The better the character, the farther you fly: legendaries dash twice, past 400,000 light years, before landing in a world that matches their type.</p>
+        </div>
+      </article>
+
+      <article class="project wide image-flip-project">
+        <div class="image-flip dark" aria-label="Saoto and Yoshino summon reveals">
+          <input type="radio" name="reveal-image" id="reveal-image-1" checked>
+          <input type="radio" name="reveal-image" id="reveal-image-2">
+
+          <figure class="flip-panel panel-1">
+            <img src="yokaiverse-reveal-saoto.jpg" alt="Saoto revealed in a dark void world after a 403,822 light year wormhole flight">
+          </figure>
+
+          <figure class="flip-panel panel-2">
+            <img src="yokaiverse-reveal-yoshino.jpg" alt="Yoshino revealed in a bright star world after a 414,622 light year wormhole flight">
+          </figure>
+
+          <div class="flip-controls" aria-label="Switch reveal image">
+            <label for="reveal-image-1">Saoto</label>
+            <label for="reveal-image-2">Yoshino</label>
+          </div>
+        </div>
+        <div>
+          <h3>The landing</h3>
+          <p>Saoto, a void type, lands in a dark nebula world. Yoshino, a star type, lands somewhere bright.</p>
+        </div>
+      </article>
+
+      <h3 class="game-title">Yokai: Pack Opening</h3>
+
+      <article class="project wide image-flip-project">
+        <div class="image-flip dark" aria-label="Yokai: Pack Opening images">
+          <input type="radio" name="pack-image" id="pack-image-1" checked>
+          <input type="radio" name="pack-image" id="pack-image-2">
+
+          <figure class="flip-panel panel-1">
+            <img src="yokai-pack-opening-cards.jpg" alt="Pulled spirit cards laid out on the play mat at the desk">
+          </figure>
+
+          <figure class="flip-panel panel-2">
+            <img src="yokai-pack-opening-desk.jpg" alt="The card desk with its pack machine and binder">
+          </figure>
+
+          <div class="flip-controls" aria-label="Switch pack opening image">
+            <label for="pack-image-1">Cards</label>
+            <label for="pack-image-2">Desk</label>
+          </div>
+        </div>
+        <div>
+          <h3>A cozy card desk</h3>
+          <p>A first-person trading card game. Players buy packs of original spirit characters, rip them open at their desk, and flip each card to see what it is worth.</p>
+        </div>
+      </article>
+
+      <article class="project wide">
+        <img src="yokai-pack-opening-card-editions.jpg" alt="Five spirit cards in different editions: Shidare, Yamibake, Tsurara, Hoshigumo and Sakurahime">
+        <div>
+          <h3>Card editions</h3>
+          <p>Cards come in editions from Standard up to Rainbow, Glass and 3D, each with its own finish.</p>
         </div>
       </article>
     </section>
